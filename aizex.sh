@@ -17,9 +17,9 @@ PID_FILE="$AIZEX_DIR/runtime/aizex.pid"
 TUNNEL_PID_FILE="$AIZEX_DIR/tunnel.pid"
 TUNNEL_LOG_FILE="$AIZEX_DIR/tunnel.log"
 
-# ⚠️ 修改为你的 VPS 信息
+# ⚠️ 修改为你的 VPS 信息（不用 VPS 可忽略隧道功能）
 VPS_USER="root"
-VPS_HOST="119.28.202.71"
+VPS_HOST="your-vps-ip"
 VPS_PORT="22"
 TUNNEL_REMOTE_PORT="8000"
 TUNNEL_LOCAL_PORT="8000"

@@ -3,6 +3,9 @@
 通过 Playwright 浏览器自动化控制 Aizex 号池（ChatGPT/Claude 共享账号平台），
 以 MCP (Model Context Protocol) 协议暴露为工具，让 agent 能操控aizex界面获取高级模型的回复，也可以写脚本批量自动生成内容。
 
+> **致谢**：本项目基于 [94series/aizex_mcp](https://github.com/94series/aizex_mcp) 改造，
+> 适配了新版 aizex.net + memofun.net 架构。感谢原作者的开源贡献。
+
 ## 架构概览
 
 ```
